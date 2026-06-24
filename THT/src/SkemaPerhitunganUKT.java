@@ -1,0 +1,3 @@
+interface SkemaPerhitunganUKT {
+    double hitungBiaya();
+}
